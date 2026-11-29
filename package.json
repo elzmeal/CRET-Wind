@@ -1,0 +1,24 @@
+{
+  "name": "wind-turbine-design-tool-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wind Turbine Design Tool - Android & iOS apps (Capacitor). Addis Ababa University, Center for Renewable Energy Technology",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "setup:android": "npm run build && npx cap add android && npx capacitor-assets generate --android && npx cap sync android",
+    "setup:ios": "npm run build && npx cap add ios && npx capacitor-assets generate --ios && npx cap sync ios",
+    "sync": "npm run build && npx cap sync",
+    "open:android": "npx cap open android",
+    "open:ios": "npx cap open ios",
+    "serve": "npx http-server public -p 8080 -c-1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/ios": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}

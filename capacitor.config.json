@@ -1,0 +1,9 @@
+{
+  "appId": "edu.aau.windturbinedesign",
+  "appName": "Wind Design",
+  "webDir": "www",
+  "server": { "androidScheme": "https", "iosScheme": "capacitor" },
+  "ios": { "contentInset": "never", "backgroundColor": "#1f3864" },
+  "android": { "backgroundColor": "#1f3864", "allowMixedContent": false },
+  "plugins": { "SplashScreen": { "launchShowDuration": 0 } }
+}
